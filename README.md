@@ -78,11 +78,3 @@ npm run preview
 ```
 
 ---
-
-## Deployment
-
-`vite.config.js` sets `base: './'`, so the compiled `dist/` bundle works seamlessly on root domains and subpath hosting:
-
-- **Vercel:** Push to GitHub and import the repository in Vercel (`vercel.json` is preconfigured).
-- **Netlify:** Push to GitHub and import the repository in Netlify (`netlify.toml` is preconfigured).
-- **GitHub Pages:** Build `dist/` and publish via GitHub Pages (`gh-pages` or GitHub Actions).
